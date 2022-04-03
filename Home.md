@@ -11,7 +11,7 @@ Pakistan was created in 1947 as the British empire was leaving the Indian subcon
  
 Pakistan includes the 5000 year old Indus valley civilization of Mohanenjo-Daro, the largest settlement built around 2500 BCE, a UNESCO world Heritage Site.  [Mohenjo-daro](https://www.google.com/maps/uv?pb=!1s0x39350a713719d55f%3A0x72b723adb98b8c6b!3m1!7e115!4shttps%3A%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipO6qnG-4UjWDNVa_qDIG0mQ5HA3Y8J8uh-bMtMw%3Dw213-h160-k-no!5smohenjo%20daro%20-%20Google%20Search!15sCgIgAQ&imagekey=!1e10!2sAF1QipPc9oHmhQxARrTEZj3PNKzDVIYSr2B-_LWQJeMe&hl=en&sa=X&ved=2ahUKEwjjnpTBhvn2AhXFk4kEHSIJAmUQoip6BAhvEAM)
 
-Pakistan is a collection of cultural groups with Punjabi, Sindhi, Pashtun, Sindhis, Mujajir, Baluchis and Kashmiries some of the main ethnicities  making up the majority population. Pakistani speak up to 74 languages according to Ethnologue. The official language is Urdu with English as a co-official language. Punjabi, Sindhi, Balochi, Passhto and Saraiki among main regional languages used in the country.
+Pakistan is a collection of cultural groups with Punjabi, Sindhi, Pashtun, Sindhis, Mujajir, Baluchis and Kashmiries some of the main ethnicities  making up the majority population. Pakistani speak up to 74 languages according to Ethnologue. The official language is Urdu with English as a co-official language. Punjabi, Sindhi, Balochi, Passhto and Saraiki are among main regional languages used in the country.
 
  
 The most popular sports in Pakistan are Crikit, Filed hockey, soccer.
