@@ -24,7 +24,7 @@ Bird: 		Chukar, Shaheen Falcon
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Chukarhuhn_Weltvogelpark_Walsrode_2010.jpg/1280px-Chukarhuhn_Weltvogelpark_Walsrode_2010.jpg)
 
 
-Animal: 	Markhor, Snow Leopard 
+Animal: 	Markhor and Snow Leopard 
 
 ![The name “Markhor” is a combination of two Persian and Pashto words: “Mar” means snake and “khor” means eater. ](https://www.geo.tv/assets/uploads/updates/2018-05-26/196961_2332010_updates.jpg)
 
@@ -32,14 +32,14 @@ Animal: 	Markhor, Snow Leopard
 
 https://www.geo.tv/latest/196961-do-you-know-why-the-markhor-is-pakistans-national-animal
 
-Aquatic	Indus river Dolphin, Mugger Crocodile 
+Aquatic	animals: Indus river Dolphin and  Mugger Crocodile 
 
 ![Indus river Dolphin ](https://i.redd.it/vsbhfvg8d9o71.jpg)
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/PK_Kirthar_NP_asv2020-02_img25.jpg/1920px-PK_Kirthar_NP_asv2020-02_img25.jpg)
 
-National Tree : Himalayan Cedar 
-https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Kalam_Valley_%282%29.JPG/1280px-Kalam_Valley_%282%29.JPG
+Tree : Himalayan Cedar 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Kalam_Valley_%282%29.JPG/1280px-Kalam_Valley_%282%29.JPG)
 
 National Mountain - K2
 
