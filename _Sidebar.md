@@ -7,4 +7,4 @@
 
 [K2 the killer mountain](https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/K2_2006b.jpg/1280px-K2_2006b.jpg)
 
-[People of Kelash](https://en.wikipedia.org/wiki/Kalash_people) 
+[People of Kalash](https://en.wikipedia.org/wiki/Kalash_people) 
