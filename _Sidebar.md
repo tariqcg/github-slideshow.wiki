@@ -9,4 +9,6 @@
 
 [A Guide to Pakistan](https://www.commisceo-global.com/resources/country-guides/pakistan-guide)
 
+[Images of Paksitan ](https://pakstockphoto.com/)
+
 [People of Kalash](https://en.wikipedia.org/wiki/Kalash_people) 
