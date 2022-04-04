@@ -7,4 +7,6 @@
 
 [K2 the killer mountain](https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/K2_2006b.jpg/1280px-K2_2006b.jpg)
 
+[A Guide to Pakistan](https://www.commisceo-global.com/resources/country-guides/pakistan-guide)
+
 [People of Kalash](https://en.wikipedia.org/wiki/Kalash_people) 
