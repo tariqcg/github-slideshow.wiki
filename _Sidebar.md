@@ -9,11 +9,11 @@
 
 [A Guide to Pakistan](https://www.commisceo-global.com/resources/country-guides/pakistan-guide)
 
-[Images of Paksitan ](https://pakstockphoto.com/)
+[Images of Pakistan ](https://pakstockphoto.com/)
 
 [People of Kalash](https://en.wikipedia.org/wiki/Kalash_people) 
 
 
 [K2 the killer mountain](https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/K2_2006b.jpg/1280px-K2_2006b.jpg)
 
-![https://s3.amazonaws.com/www.explorersweb.com/wp-content/uploads/2021/06/23232514/Mirza-and-K2.jpg](K2)
+![K2 ](https://s3.amazonaws.com/www.explorersweb.com/wp-content/uploads/2021/06/23232514/Mirza-and-K2.jpg)
