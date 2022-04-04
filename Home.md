@@ -1,5 +1,5 @@
 # Pakistan - Introduction
-![Green  with white stipe flag with crecent moon and star symbol](https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/220px-Flag_of_Pakistan.svg.png)
+![Green with white stripe flag with crescent moon and star symbol](https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/220px-Flag_of_Pakistan.svg.png)
 
 ## Faith, Unity, Discipline  
 ![The state emblem of Pakistan ](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/State_emblem_of_Pakistan.svg/220px-State_emblem_of_Pakistan.svg.png)
@@ -19,9 +19,10 @@ The most popular sports in Pakistan are Crikit, Filed hockey, soccer.
 
 
 ## National symbols 
+
 ### Flower : 	Jasmine
 
-![Jasmin - Pakistna's national flower ](https://upload.wikimedia.org/wikipedia/commons/0/09/Pakistan-Jasmin.jpg)
+![Jasmin - Pakistan's national flower ](https://upload.wikimedia.org/wikipedia/commons/0/09/Pakistan-Jasmin.jpg)
 
 ### Bird: 		Chukar, Shaheen Falcon 
 
@@ -32,7 +33,7 @@ The most popular sports in Pakistan are Crikit, Filed hockey, soccer.
 
 ![The name “Markhor” is a combination of two Persian and Pashto words: “Mar” means snake and “khor” means eater. ](https://www.geo.tv/assets/uploads/updates/2018-05-26/196961_2332010_updates.jpg)
 
-![Snow Lepard of Pkaistan ](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Snow_Leopard_In_Naltar_Gilgit.jpg/1280px-Snow_Leopard_In_Naltar_Gilgit.jpg)
+![Snow Leopard of Pakistan ](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Snow_Leopard_In_Naltar_Gilgit.jpg/1280px-Snow_Leopard_In_Naltar_Gilgit.jpg)
 
 https://www.geo.tv/latest/196961-do-you-know-why-the-markhor-is-pakistans-national-animal
 
@@ -55,8 +56,11 @@ K2 is the second highest mountain in the world, rising 28,251 feet above sea lev
 
 ![K2 the second highest mountain in the world ](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/K2%2C_Mount_Godwin_Austen%2C_Chogori%2C_Savage_Mountain.jpg/1280px-K2%2C_Mount_Godwin_Austen%2C_Chogori%2C_Savage_Mountain.jpg)
 
-Image of Pakistan[Images of Pakistan ](https://pakstockphoto.com/)
+## Image of Pakistan
+[Images of Pakistan ](https://pakstockphoto.com/)
 
-https://en.wikipedia.org/wiki/National_symbols_of_Pakistan 
+## National Symbols link [Pakistani National Symbols](https://en.wikipedia.org/wiki/National_symbols_of_Pakistan )
 
-https://www.commisceo-global.com/resources/country-guides/pakistan-guide
+
+### A guide to Pakistan [A Guide to Pakistan [(https://www.commisceo-global.com/resources/country-guides/pakistan-guidehttps://www.commisceo-global.com/resources/country-guides/pakistan-guide)
+ 
