@@ -56,11 +56,8 @@ K2 is the second highest mountain in the world, rising 28,251 feet above sea lev
 
 ![K2 the second highest mountain in the world ](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/K2%2C_Mount_Godwin_Austen%2C_Chogori%2C_Savage_Mountain.jpg/1280px-K2%2C_Mount_Godwin_Austen%2C_Chogori%2C_Savage_Mountain.jpg)
 
-## Image of Pakistan
 [Images of Pakistan ](https://pakstockphoto.com/)
 
-## National Symbols link [Pakistani National Symbols](https://en.wikipedia.org/wiki/National_symbols_of_Pakistan )
+[Pakistani National Symbols](https://en.wikipedia.org/wiki/National_symbols_of_Pakistan )
 
-
-### A guide to Pakistan [A Guide to Pakistan [(https://www.commisceo-global.com/resources/country-guides/pakistan-guidehttps://www.commisceo-global.com/resources/country-guides/pakistan-guide)
- 
+[A Guide to Pakistan](https://www.commisceo-global.com/resources/country-guides/pakistan-guide)
