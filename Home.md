@@ -5,7 +5,7 @@
 ![The state emblem of Pakistan ](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/State_emblem_of_Pakistan.svg/220px-State_emblem_of_Pakistan.svg.png)
 
 Map of Pakistan and its Neighbors Iran, Afghanistan, China, and India.
-![Map of Pakistan ](https://www.nationsonline.org/maps/Pakistan_map.jpg)
+[Map of Pakistan ](https://www.nationsonline.org/maps/Pakistan_map.jpg)
 
 Pakistan was created in 1947 as the British empire was leaving the Indian subcontinent.  Pakistan has a population of 220 million making it the second largest Muslim majority country after Indonesia. Majority religion is Islam, with believers of Sikhism, Hinduism and Christianity calling it home also. 
  
