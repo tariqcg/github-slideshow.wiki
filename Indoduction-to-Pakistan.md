@@ -1,8 +1,8 @@
 # Pakistan - Introduction
-![Green with white stripe flag with crescent moon and star symbol](https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/220px-Flag_of_Pakistan.svg.png)
+![Green with white stripe flag with crescent moon and star symbol](img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/220px-Flag_of_Pakistan.svg.png" width="100" height="100")
 
 ## Faith, Unity, Discipline  
-![The state emblem of Pakistan ](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/State_emblem_of_Pakistan.svg/220px-State_emblem_of_Pakistan.svg.png)
+![The state emblem of Pakistan ](img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/State_emblem_of_Pakistan.svg/220px-State_emblem_of_Pakistan.svg.png" width="100" height="100")
 
 Map of Pakistan and its Neighbors Iran, Afghanistan, China, and India.
 [Map of Pakistan ](https://www.nationsonline.org/maps/Pakistan_map.jpg)
