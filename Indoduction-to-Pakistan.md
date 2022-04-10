@@ -64,6 +64,10 @@ K2 is the second highest mountain in the world, rising 28,251 feet above sea lev
 
 K2 the second highest mountain in the world
 
+[K2 the killer mountain](https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/K2_2006b.jpg/1280px-K2_2006b.jpg)
+
+![K2 ](https://s3.amazonaws.com/www.explorersweb.com/wp-content/uploads/2021/06/23232514/Mirza-and-K2.jpg)
+
 [[https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/K2%2C_Mount_Godwin_Austen%2C_Chogori%2C_Savage_Mountain.jpg/1280px-K2%2C_Mount_Godwin_Austen%2C_Chogori%2C_Savage_Mountain.jpg|width=900px]]
 
 [Images of Pakistan ](https://pakstockphoto.com/)
@@ -72,10 +76,4 @@ K2 the second highest mountain in the world
 
 [A Guide to Pakistan](https://www.commisceo-global.com/resources/country-guides/pakistan-guide)
 
-[Images of Pakistan ](https://pakstockphoto.com/)
-
 [People of Kalash](https://en.wikipedia.org/wiki/Kalash_people) 
-
-[K2 the killer mountain](https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/K2_2006b.jpg/1280px-K2_2006b.jpg)
-
-![K2 ](https://s3.amazonaws.com/www.explorersweb.com/wp-content/uploads/2021/06/23232514/Mirza-and-K2.jpg)
