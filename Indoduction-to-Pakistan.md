@@ -16,7 +16,14 @@ Pakistan includes the 5000 year old Indus valley civilization of Mohanenjo-Daro,
 
 Pakistan is a collection of cultural groups with Punjabi, Sindhi, Pashtun, Sindhis, Mujajir, Baluchis and Kashmiries some of the main ethnicities  making up the majority population. Pakistani speak up to 74 languages according to Ethnologue. The official language is Urdu with English as a co-official language. Punjabi, Sindhi, Balochi, Passhto and Saraiki are among main regional languages used in the country.
 
-The most popular sports in Pakistan are Crikit, Filed hockey, soccer.
+## Top two mosque of Pakistan 
+[[https://secureservercdn.net/160.153.138.71/9d7.03b.myftpupload.com/wp-content/uploads/2020/09/Faisal-Mosque.jpg |width=400px]]
+
+[[https://secureservercdn.net/160.153.138.71/9d7.03b.myftpupload.com/wp-content/uploads/2020/09/Badshahi-Mosque.jpg |width=400px]]
+ 
+The most popular sports in Pakistan are cricket, filed hockey, soccer, and squash.
+
+[[https://media.gettyimages.com/photos/india-captain-virat-kohli-shakes-hands-with-pakistan-batsman-imad-picture-id1156314642?k=20&m=1156314642&s=612x612&w=0&h=3IZN3D4BDkhxbLSwNC7VfHqZYR55L9dbjDBmTdQqGA4=|width=400px]]
 
 [[https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/HOCKEY_ARGENTINA_PAKISTAN.jpg/1280px-HOCKEY_ARGENTINA_PAKISTAN.jpg|width=400px]]
 
