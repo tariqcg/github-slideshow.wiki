@@ -23,9 +23,7 @@ Pakistan is a collection of cultural groups with Punjabi, Sindhi, Pashtun, Sindh
  
 The most popular sports in Pakistan are cricket, filed hockey, soccer, and squash.
 
-[[https://media.gettyimages.com/photos/india-captain-virat-kohli-shakes-hands-with-pakistan-batsman-imad-picture-id1156314642?k=20&m=1156314642&s=612x612&w=0&h=3IZN3D4BDkhxbLSwNC7VfHqZYR55L9dbjDBmTdQqGA4=|width=400px]]
-
-[[https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/HOCKEY_ARGENTINA_PAKISTAN.jpg/1280px-HOCKEY_ARGENTINA_PAKISTAN.jpg|width=400px]]
+[[https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/HOCKEY_ARGENTINA_PAKISTAN.jpg/1280px-HOCKEY_ARGENTINA_PAKISTAN.jpg |width=400px]]
 
 ## National symbols 
 
