@@ -8,7 +8,6 @@
 
 Map of Pakistan and its Neighbors Iran, Afghanistan, China, and India.
 
-
 Pakistan was created in 1947 as the British empire was leaving the Indian subcontinent.  Pakistan has a population of 220 million making it the second largest Muslim majority country after Indonesia. Majority religion is Islam, with believers of Sikhism, Hinduism and Christianity calling it home also. 
  
 Pakistan includes the 5000 year old Indus valley civilization of Mohanenjo-Daro, the largest settlement built around 2500 BCE, a UNESCO world Heritage Site.  [Mohenjo-daro](https://www.google.com/maps/uv?pb=!1s0x39350a713719d55f%3A0x72b723adb98b8c6b!3m1!7e115!4shttps%3A%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipO6qnG-4UjWDNVa_qDIG0mQ5HA3Y8J8uh-bMtMw%3Dw213-h160-k-no!5smohenjo%20daro%20-%20Google%20Search!15sCgIgAQ&imagekey=!1e10!2sAF1QipPc9oHmhQxARrTEZj3PNKzDVIYSr2B-_LWQJeMe&hl=en&sa=X&ved=2ahUKEwjjnpTBhvn2AhXFk4kEHSIJAmUQoip6BAhvEAM)
@@ -62,11 +61,11 @@ K2 is the second highest mountain in the world, rising 28,251 feet above sea lev
 
 [K2 3D climb ](https://www.youtube.com/watch?v=UF-wlAEC3f4)
 
-K2 the second highest mountain in the world
-
 [K2 the killer mountain](https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/K2_2006b.jpg/1280px-K2_2006b.jpg)
 
 ![K2 ](https://s3.amazonaws.com/www.explorersweb.com/wp-content/uploads/2021/06/23232514/Mirza-and-K2.jpg)
+
+K2 the second highest mountain in the world
 
 [[https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/K2%2C_Mount_Godwin_Austen%2C_Chogori%2C_Savage_Mountain.jpg/1280px-K2%2C_Mount_Godwin_Austen%2C_Chogori%2C_Savage_Mountain.jpg|width=900px]]
 
