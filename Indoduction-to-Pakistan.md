@@ -1,7 +1,7 @@
 # Pakistan - Introduction
 ###  Green with white stripe flag with crescent moon and star symbol
 
-[[https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/220px-Flag_of_Pakistan.svg.png|width=250px]]    [[https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/State_emblem_of_Pakistan.svg/220px-State_emblem_of_Pakistan.svg.png|width=200px]]
+[[https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/220px-Flag_of_Pakistan.svg.png|width=250px]]    [[https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/State_emblem_of_Pakistan.svg/220px-State_emblem_of_Pakistan.svg.png|width=200px]] [[https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/220px-Flag_of_Pakistan.svg.png|width=250px]]  
 
 Map of Pakistan and its Neighbors Iran, Afghanistan, China, and India.
 
@@ -62,7 +62,7 @@ K2 is the second highest mountain in the world, rising 28,251 feet above sea lev
 
 ![K2 ](https://s3.amazonaws.com/www.explorersweb.com/wp-content/uploads/2021/06/23232514/Mirza-and-K2.jpg)
 
-K2 the second highest mountain in the world
+K2 the second-highest mountain in the world
 
 [[https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/K2%2C_Mount_Godwin_Austen%2C_Chogori%2C_Savage_Mountain.jpg/1280px-K2%2C_Mount_Godwin_Austen%2C_Chogori%2C_Savage_Mountain.jpg|width=900px]]
 
